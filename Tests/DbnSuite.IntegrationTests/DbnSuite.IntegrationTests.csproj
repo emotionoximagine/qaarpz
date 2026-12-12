@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" />
+    <PackageReference Include="Microsoft.Extensions.TimeProvider.Testing" />
+    <!-- An independent reader to check an exported Parquet file against. -->
+    <PackageReference Include="Parquet.Net" />
+    <PackageReference Include="Shouldly" />
+    <PackageReference Include="Testcontainers" />
+    <PackageReference Include="xunit.v3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\Shared\S3Ready.cs" Link="Shared\S3Ready.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Core\DbnSuite.Client\DbnSuite.Client.csproj" />
+    <ProjectReference Include="..\..\Core\DbnSuite.Sync.Core\DbnSuite.Sync.Core.csproj" />
+    <ProjectReference Include="..\..\Core\DbnSuite.Sync.Data\DbnSuite.Sync.Data.csproj" />
+    <ProjectReference Include="..\..\Core\DbnSuite.Sync.Worker\DbnSuite.Sync.Worker.csproj" />
+    <ProjectReference Include="..\..\Core\DbnSuite.Spool\DbnSuite.Spool.csproj" />
+  </ItemGroup>
+
+  <!-- One definition of the DBN byte layout, shared with the unit tests. -->
+  <ItemGroup>
+    <Compile Include="..\Shared\DbnBytes.cs" Link="Support\DbnBytes.cs" />
+  </ItemGroup>
+
+</Project>

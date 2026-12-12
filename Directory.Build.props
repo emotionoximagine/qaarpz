@@ -1,0 +1,25 @@
+<Project>
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <!-- What every package says about where it comes from. -->
+  <PropertyGroup>
+    <Authors>SquidEyes</Authors>
+    <Copyright>Copyright (c) 2026 SquidEyes, LLC</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://dbnsuite.squideyes.com</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/squideyes/DbnSuite</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageReleaseNotes>https://github.com/squideyes/DbnSuite/blob/main/CHANGELOG.md</PackageReleaseNotes>
+    <PackageTags>databento;dbn;market-data;order-book;futures;cme;parquet;ninjatrader</PackageTags>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+</Project>
